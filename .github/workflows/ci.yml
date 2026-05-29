@@ -19,5 +19,5 @@ jobs:
 
       - name: Verificar repositorio
         run: |
-          echo "Pipeline ejecutándose correctamente"
-          echo "Repositorio listo para CI/CD"
+          echo "Simulando una prueba fallida"
+          exit 1
